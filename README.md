@@ -63,3 +63,5 @@ GPL v3 or later, see [LICENSE](LICENSE).
 ## Author
 
 Nam Tran, Google Ads and tracking, Munich: [nam-tran.de](https://nam-tran.de)
+
+Help with Matomo setup, campaign tracking or audits (in German): [Matomo consulting](https://nam-tran.de/matomo-experte/).
