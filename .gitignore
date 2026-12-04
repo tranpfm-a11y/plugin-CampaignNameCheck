@@ -1,0 +1,5 @@
+dev/vendor/
+dev/.env
+dev/composer.json
+dev/composer.lock
+dev/shots/

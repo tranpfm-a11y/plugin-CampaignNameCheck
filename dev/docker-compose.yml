@@ -1,0 +1,30 @@
+# Local Matomo test instance for CampaignNameCheck. Listens on 127.0.0.1 only.
+# Start:  docker compose -f dev/docker-compose.yml --env-file dev/.env up -d
+# Matomo 5: MATOMO_IMAGE=matomo:5-apache PORT=8087 docker compose -p cnc-test5 -f dev/docker-compose.yml --env-file dev/.env up -d
+# Plugin: dev/deploy-plugin.sh copies the plugin into the container and activates it.
+name: cnc-test
+services:
+  db:
+    image: mariadb:11
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_PASSWORD}
+      MARIADB_DATABASE: matomo
+      MARIADB_USER: matomo
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - db:/var/lib/mysql
+  app:
+    image: ${MATOMO_IMAGE:-matomo:6-apache}
+    depends_on: [db]
+    ports:
+      - "127.0.0.1:${PORT:-8086}:80"
+    environment:
+      MATOMO_DATABASE_HOST: db
+      MATOMO_DATABASE_USERNAME: matomo
+      MATOMO_DATABASE_PASSWORD: ${DB_PASSWORD}
+      MATOMO_DATABASE_DBNAME: matomo
+    volumes:
+      - matomo:/var/www/html
+volumes:
+  db:
+  matomo:
