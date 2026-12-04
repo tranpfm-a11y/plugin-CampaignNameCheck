@@ -1,6 +1,6 @@
 ## Changelog
 
-### 6.0.0 (Matomo 6) and 5.0.0 (Matomo 5)
+### 5.0.0 (Matomo 5)
 
 First release.
 
