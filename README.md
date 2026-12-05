@@ -35,7 +35,9 @@ The naming scheme is set per website under **Administration > Websites > Manage*
 
 ## Installation
 
-Install the plugin from the Matomo Marketplace (**Administration > Platform > Marketplace**) or copy it to `plugins/CampaignNameCheck` and activate it under **Administration > System > Plugins**. Then open **Administration > Websites > Manage**, edit a website and adjust the naming scheme.
+1. Download the version for your Matomo from GitHub: a tag that starts with `6.` for Matomo 6, a tag that starts with `5.` for Matomo 5 (see [Tags](https://github.com/tranpfm-a11y/plugin-CampaignNameCheck/tags)). Once Matomo has approved CampaignNameCheck for the Marketplace, you can also install it under **Administration > Platform > Marketplace**.
+2. As a Super User, open **Administration > Plugins > Manage Plugins** and click **upload a plugin in .zip format**. Uploading works only if `enable_plugin_upload = 1` is set in the `[General]` section of `config/config.ini.php`; set it back to `0` afterwards. For a manual installation, copy the folder to `plugins/CampaignNameCheck` (the folder must be named `CampaignNameCheck`) and activate the plugin under **Administration > Plugins > Manage Plugins**.
+3. Open **Administration > Websites > Manage**, edit a website and adjust the naming scheme.
 
 ## API
 
@@ -55,6 +57,8 @@ Prüft Kampagnennamen und Kampagnenparameter (utm_*, mtm_*, pk_*) gegen ein Name
 Der Bericht **Akquisition > Kampagnennamen-Prüfung** listet Großbuchstaben, Leerzeichen, Umlaute, nicht erlaubte Zeichen, leere Namensteile, zu wenige Teile, Abweichungen vom Muster, unbekannte Quellen und Medien, fehlende Pflichtwerte und Schreibvarianten desselben Werts. Das Schema stellst du pro Website unter **Administration > Websites > Verwalten** ein. Eine Vorlage dafür ist das [UTM-Namensschema auf nam-tran.de](https://nam-tran.de/werkzeuge/utm-namensschema/).
 
 Ohne weitere Plugins prüft es Kampagnenname und Keyword aus dem Kampagnenbericht von Matomo (dort immer kleingeschrieben). Mit dem kostenlosen Plugin Marketing Campaigns Reporting kommen Quelle, Medium und Inhalt dazu, mit Groß- und Kleinschreibung. Das Plugin stellt keine externen Anfragen und speichert nur die Einstellungen der Website.
+
+Installation: Lade die passende Version von GitHub (Tag mit `6.` für Matomo 6, mit `5.` für Matomo 5) und lade die ZIP-Datei als Super User unter **Administration > Plugins > Plugins verwalten** hoch. Dafür muss `enable_plugin_upload = 1` in `config/config.ini.php` stehen, danach wieder `0`. Im Matomo Marketplace steht das Plugin erst nach der Freigabe durch Matomo.
 
 ## License
 
