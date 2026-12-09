@@ -1,7 +1,7 @@
 {
     "name": "CampaignNameCheck",
     "description": "Checks campaign names and UTM/MTM parameters against a naming scheme per website and reports naming issues, suggested spellings and visit counts.",
-    "version": "6.0.1",
+    "version": "6.0.2",
     "theme": false,
     "require": {
         "matomo": ">=6.0.0-b1,<7.0.0-b1",
@@ -10,6 +10,7 @@
     "authors": [
         {
             "name": "Nam Tran",
+            "email": "frag@nam-tran.de",
             "homepage": "https://nam-tran.de"
         }
     ],
@@ -19,6 +20,7 @@
     "wordpress-compatible": false,
     "category": "insights",
     "support": {
+        "email": "frag@nam-tran.de",
         "issues": "https://github.com/tranpfm-a11y/plugin-CampaignNameCheck/issues",
         "source": "https://github.com/tranpfm-a11y/plugin-CampaignNameCheck"
     },
