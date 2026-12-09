@@ -1,5 +1,9 @@
 ## Changelog
 
+### 5.0.2 (Matomo 5)
+
+* Added a contact e-mail address to the plugin metadata.
+
 ### 5.0.1 (Matomo 5)
 
 * Clarified installation, per-site settings, visit-log retention and the 5,000-combination limit in English and German.
