@@ -17,7 +17,12 @@ const browser = await chromium.launch(process.env.CHROME ? { executablePath: pro
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, deviceScaleFactor: 1 });
 page.on("pageerror", e => console.log("pageerror:", e.message));
 
-await page.request.post(BASE + `index.php?module=API&method=LanguagesManager.setLanguageForUser&login=${env.MATOMO_TEST_USER}&languageCode=${lang}&format=json&token_auth=${env.MATOMO_TEST_TOKEN}`);
+await page.request.post(BASE + "index.php", {
+  form: {
+    module: "API", method: "LanguagesManager.setLanguageForUser", login: env.MATOMO_TEST_USER,
+    languageCode: lang, format: "json", token_auth: env.MATOMO_TEST_TOKEN,
+  },
+});
 await page.goto(BASE + "index.php?module=Login");
 await page.locator("input[name=form_login]").first().fill(env.MATOMO_TEST_USER);
 await page.locator("input[name=form_password]").first().fill(env.MATOMO_TEST_PASSWORD);
