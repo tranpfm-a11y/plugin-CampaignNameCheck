@@ -7,12 +7,12 @@ cd "$(dirname "$0")/.."
 DOCKER="${DOCKER:-docker}"
 IMAGE="${1:-composer:2}"
 
-tar c --exclude=dev/vendor --exclude=.git . | "$DOCKER" run --rm -i "$IMAGE" sh -c '
+tar c -- *.php Categories Checker Reports tests/Unit dev/bootstrap.php dev/phpunit.xml | "$DOCKER" run --rm -i "$IMAGE" sh -c '
   set -e
   mkdir -p /p && tar x -C /p && cd /p
   for f in $(find . -name "*.php" -not -path "./dev/*"); do php -l "$f" >/dev/null; done
   echo "php -l ok ($(php -r "echo PHP_VERSION;"))"
-  if ! command -v composer >/dev/null; then echo "no composer in image, syntax check only"; exit 0; fi
-  cd dev && composer require --quiet --no-interaction --dev "phpunit/phpunit:^10" >/dev/null 2>&1
+  cd dev
+  composer require --quiet --no-interaction --dev "phpunit/phpunit:^10"
   vendor/bin/phpunit -c phpunit.xml
 '

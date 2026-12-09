@@ -1,5 +1,11 @@
 ## Changelog
 
+### 5.0.1 (Matomo 5)
+
+* Clarified installation, per-site settings, visit-log retention and the 5,000-combination limit in English and German.
+* Updated Marketplace license metadata and limited the listing to Matomo On-Premise.
+* Excluded development files from release ZIPs and made a missing PHPUnit run fail the test command.
+
 ### 5.0.0 (Matomo 5)
 
 First release.
