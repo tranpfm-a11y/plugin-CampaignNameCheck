@@ -74,6 +74,8 @@ GPL v3 or later, see [LICENSE](LICENSE).
 
 ## Author
 
-Nam Tran, Google Ads and tracking, Munich: [nam-tran.de](https://nam-tran.de)
+Nam Tran, freelance Google Ads and tracking consultant in Munich, Germany.
 
-Help with Matomo setup, campaign tracking or audits (in German): [Matomo consulting](https://nam-tran.de/matomo-experte/).
+- Website: [nam-tran.de](https://nam-tran.de/)
+- Matomo setup, campaign tracking and audits (in German): [Matomo consulting](https://nam-tran.de/matomo-experte/)
+- Questions about the plugin: [GitHub issues](https://github.com/tranpfm-a11y/plugin-CampaignNameCheck/issues)
